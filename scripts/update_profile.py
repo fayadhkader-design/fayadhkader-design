@@ -40,9 +40,9 @@ LANGUAGE_COLORS = {
 
 REPO_TAGLINES = {
     "ServeAI": "on-device iOS tennis serve analysis",
-    "GradeKade": "scan-to-grade paper test booklet app",
-    "ouranos-prediction-model": "spacecraft telemetry anomaly detection",
-    "content-trend-radar-virlo": "emerging creator behavior trend detector",
+    "GradeKade": "scan-to-grade paper booklet app",
+    "ouranos-prediction-model": "spacecraft telemetry anomaly ML",
+    "content-trend-radar-virlo": "creator trend behavior detector",
 }
 
 GRAPHQL_QUERY = """
@@ -152,8 +152,9 @@ def compute_stats(user: dict) -> dict:
             continue
         active_repo_name = name
         active_repo_desc = REPO_TAGLINES.get(name) or (repo.get("description") or "").strip()
-        if len(active_repo_desc) > 44:
-            active_repo_desc = active_repo_desc[:41].rstrip() + "..."
+        max_desc_len = max(18, 56 - len(active_repo_name))
+        if len(active_repo_desc) > max_desc_len:
+            active_repo_desc = active_repo_desc[: max_desc_len - 3].rstrip() + "..."
         if not active_repo_desc:
             active_repo_desc = "active engineering build"
         pushed = repo.get("pushedAt")
@@ -340,6 +341,10 @@ def render_hero_svg(stats: dict, theme_name: str) -> str:
     <clipPath id="lang-bar-clip-{theme_name}">
       <rect x="572" y="218" width="258" height="7" rx="3.5" />
     </clipPath>
+
+    <clipPath id="shipping-clip-{theme_name}">
+      <rect x="44" y="212" width="474" height="62" />
+    </clipPath>
   </defs>
 
   <style>
@@ -448,8 +453,10 @@ def render_hero_svg(stats: dict, theme_name: str) -> str:
     <text x="50" y="233" class="mono-eyebrow" fill="{t['text_muted']}" style="font-size: 9.8px;">&gt; CURRENTLY SHIPPING</text>
     <text x="512" y="233" text-anchor="end" class="mono-xs" fill="{t['text_faint']}">pushed {active_date}</text>
 
-    <circle cx="54" cy="253" r="3.2" fill="{t['accent']}" />
-    <text x="66" y="257" class="mono-repo" fill="{t['text_primary']}">{active_repo} <tspan class="sans-sub" fill="{t['text_muted']}">— {active_desc}</tspan><tspan class="caret" fill="{t['accent']}"> ▍</tspan></text>
+    <g clip-path="url(#shipping-clip-{theme_name})">
+      <circle cx="54" cy="253" r="3.2" fill="{t['accent']}" />
+      <text x="66" y="257" class="mono-repo" fill="{t['text_primary']}">{active_repo} <tspan class="sans-sub" fill="{t['text_muted']}">— {active_desc}</tspan><tspan class="caret" fill="{t['accent']}"> ▍</tspan></text>
+    </g>
 
     <!-- Right Column: Live Telemetry Panel -->
     <rect x="554" y="66" width="294" height="208" rx="10" fill="{t['bg_card']}" stroke="{t['border_inner']}" stroke-width="1" />

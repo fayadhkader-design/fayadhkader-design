@@ -25,6 +25,10 @@
     <clipPath id="lang-bar-clip-dark">
       <rect x="572" y="218" width="258" height="7" rx="3.5" />
     </clipPath>
+
+    <clipPath id="shipping-clip-dark">
+      <rect x="44" y="212" width="474" height="62" />
+    </clipPath>
   </defs>
 
   <style>
@@ -133,8 +137,10 @@
     <text x="50" y="233" class="mono-eyebrow" fill="#8b949e" style="font-size: 9.8px;">&gt; CURRENTLY SHIPPING</text>
     <text x="512" y="233" text-anchor="end" class="mono-xs" fill="#545d68">pushed Dec 05</text>
 
-    <circle cx="54" cy="253" r="3.2" fill="#3fb950" />
-    <text x="66" y="257" class="mono-repo" fill="#f0f6fc">ouranos-prediction-model <tspan class="sans-sub" fill="#8b949e">— spacecraft telemetry anomaly detection</tspan><tspan class="caret" fill="#3fb950"> ▍</tspan></text>
+    <g clip-path="url(#shipping-clip-dark)">
+      <circle cx="54" cy="253" r="3.2" fill="#3fb950" />
+      <text x="66" y="257" class="mono-repo" fill="#f0f6fc">ouranos-prediction-model <tspan class="sans-sub" fill="#8b949e">— spacecraft telemetry anomaly ML</tspan><tspan class="caret" fill="#3fb950"> ▍</tspan></text>
+    </g>
 
     <!-- Right Column: Live Telemetry Panel -->
     <rect x="554" y="66" width="294" height="208" rx="10" fill="#131922" stroke="#262e3a" stroke-width="1" />
@@ -144,14 +150,14 @@
     <line x1="572" y1="98" x2="830" y2="98" stroke="#21262d" stroke-width="1" />
 
     <!-- Row 1 Metrics -->
-    <text x="572" y="127" class="metric-val" fill="#f0f6fc">1,167</text>
+    <text x="572" y="127" class="metric-val" fill="#f0f6fc">1,168</text>
     <text x="572" y="143" class="metric-lbl" fill="#8b949e">contributions</text>
 
-    <text x="708" y="127" class="metric-val" fill="#f0f6fc">982</text>
+    <text x="708" y="127" class="metric-val" fill="#f0f6fc">983</text>
     <text x="708" y="143" class="metric-lbl" fill="#8b949e">commits</text>
 
     <!-- Row 2 Metrics -->
-    <text x="572" y="177" class="metric-val" fill="#f0f6fc">62</text>
+    <text x="572" y="177" class="metric-val" fill="#f0f6fc">61</text>
     <text x="572" y="193" class="metric-lbl" fill="#8b949e">active days</text>
 
     <text x="708" y="177" class="metric-val" fill="#f0f6fc">9</text>
