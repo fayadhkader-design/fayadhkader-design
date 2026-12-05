@@ -1,0 +1,175 @@
+<svg width="880" height="304" viewBox="0 0 880 304" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fayadh Kader GitHub Profile">
+  <defs>
+    <radialGradient id="aura-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 38) rotate(18) scale(340 180)">
+      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="grid-fade-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 152) scale(360 180)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#c8d1da" />
+    </pattern>
+
+    <mask id="dots-mask-light">
+      <rect width="880" height="304" fill="url(#grid-fade-light)" />
+    </mask>
+
+    <clipPath id="outer-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="303" rx="14" />
+    </clipPath>
+
+    <clipPath id="lang-bar-clip-light">
+      <rect x="572" y="218" width="258" height="7" rx="3.5" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: -1.1px;
+    }
+    .sans-body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      font-weight: 400;
+    }
+    .sans-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 400;
+    }
+    .metric-val {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .metric-lbl {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+    .mono-eyebrow {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .mono-repo {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .mono-sm {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+    }
+    .mono-xs {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.65; transform: scale(1); }
+      70% { opacity: 0; transform: scale(2.15); }
+      100% { opacity: 0; transform: scale(2.15); }
+    }
+    @keyframes blinkCaret {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .caret {
+      animation: blinkCaret 1.15s step-end infinite;
+    }
+  </style>
+
+  <!-- Outer Card -->
+  <g clip-path="url(#outer-clip-light)">
+    <rect x="0.5" y="0.5" width="879" height="303" rx="14" fill="#ffffff" />
+    <rect width="880" height="304" fill="url(#dots-light)" mask="url(#dots-mask-light)" />
+    <rect width="880" height="304" fill="url(#aura-light)" />
+
+    <!-- Top Chrome Bar -->
+    <circle cx="26" cy="22" r="4" fill="#d0d7de" />
+    <circle cx="40" cy="22" r="4" fill="#d0d7de" />
+    <circle cx="54" cy="22" r="4" fill="#d0d7de" />
+    <text x="72" y="25.5" class="mono" fill="#57606a">fayadhkader-design / README.md</text>
+
+    <!-- Active Status Pill -->
+    <rect x="674" y="11" width="174" height="22" rx="11" fill="rgba(26, 127, 55, 0.08)" stroke="rgba(26, 127, 55, 0.25)" stroke-width="1" />
+    <circle cx="689" cy="22" r="3.5" fill="#1a7f37" class="pulse-ring" />
+    <circle cx="689" cy="22" r="3.2" fill="#1a7f37" />
+    <text x="701" y="25.5" class="mono-eyebrow" fill="#1a7f37" style="font-size: 9.8px; letter-spacing: 0.75px;">ACTIVE · CHAPEL HILL</text>
+
+    <line x1="0" y1="44" x2="880" y2="44" stroke="#eaeef2" stroke-width="1" />
+
+    <!-- Left Column: Identity -->
+    <text x="34" y="86" class="mono-eyebrow" fill="#1a7f37">UNC CHAPEL HILL · BUSINESS &amp; DATA SCIENCE</text>
+    <text x="32" y="130" class="sans-title" fill="#1f2328">Fayadh Kader</text>
+
+    <text x="34" y="162" class="sans-body" fill="#24292f">Building AI, iOS, and data products from scratch.</text>
+    <text x="34" y="185" class="sans-body" fill="#57606a">Computer vision, telemetry ML, and full-stack prototypes.</text>
+
+    <!-- Currently Shipping Strip -->
+    <rect x="34" y="212" width="494" height="62" rx="10" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+    <text x="50" y="233" class="mono-eyebrow" fill="#57606a" style="font-size: 9.8px;">&gt; CURRENTLY SHIPPING</text>
+    <text x="512" y="233" text-anchor="end" class="mono-xs" fill="#8c959f">pushed Dec 05</text>
+
+    <circle cx="54" cy="253" r="3.2" fill="#1a7f37" />
+    <text x="66" y="257" class="mono-repo" fill="#1f2328">ouranos-prediction-model <tspan class="sans-sub" fill="#57606a">— spacecraft telemetry anomaly detection</tspan><tspan class="caret" fill="#1a7f37"> ▍</tspan></text>
+
+    <!-- Right Column: Live Telemetry Panel -->
+    <rect x="554" y="66" width="294" height="208" rx="10" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+
+    <text x="572" y="88" class="mono-eyebrow" fill="#57606a" style="font-size: 10px;">TELEMETRY</text>
+    <text x="830" y="88" text-anchor="end" class="mono-eyebrow" fill="#1a7f37" style="font-size: 9.8px;">LAST 12M</text>
+    <line x1="572" y1="98" x2="830" y2="98" stroke="#eaeef2" stroke-width="1" />
+
+    <!-- Row 1 Metrics -->
+    <text x="572" y="127" class="metric-val" fill="#1f2328">1,165</text>
+    <text x="572" y="143" class="metric-lbl" fill="#57606a">contributions</text>
+
+    <text x="708" y="127" class="metric-val" fill="#1f2328">981</text>
+    <text x="708" y="143" class="metric-lbl" fill="#57606a">commits</text>
+
+    <!-- Row 2 Metrics -->
+    <text x="572" y="177" class="metric-val" fill="#1f2328">61</text>
+    <text x="572" y="193" class="metric-lbl" fill="#57606a">active days</text>
+
+    <text x="708" y="177" class="metric-val" fill="#1f2328">8</text>
+    <text x="708" y="193" class="metric-lbl" fill="#57606a">repositories</text>
+
+    <line x1="572" y1="206" x2="830" y2="206" stroke="#eaeef2" stroke-width="1" />
+
+    <!-- Language Bar -->
+    <g clip-path="url(#lang-bar-clip-light)">
+      <rect x="572.0" y="218" width="144.8" height="7" fill="#3572A5" /><rect x="718.8" y="218" width="73.7" height="7" fill="#F05138" /><rect x="794.4" y="218" width="35.6" height="7" fill="#3178c6" />
+    </g>
+
+    <!-- Language Legend -->
+    <circle cx="575.5" cy="242" r="3.5" fill="#3572A5" /><text x="583" y="245.5" class="mono-sm" fill="#24292f">Python <tspan fill="#57606a">57%</tspan></text><circle cx="673.5" cy="242" r="3.5" fill="#F05138" /><text x="681" y="245.5" class="mono-sm" fill="#24292f">Swift <tspan fill="#57606a">29%</tspan></text><circle cx="769.5" cy="242" r="3.5" fill="#3178c6" /><text x="777" y="245.5" class="mono-sm" fill="#24292f">TS <tspan fill="#57606a">14%</tspan></text>
+
+    <text x="572" y="263" class="mono-xs" fill="#8c959f">auto-synced Dec 05, 2026</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="879" height="303" rx="14" stroke="#d0d7de" stroke-width="1" />
+</svg>
