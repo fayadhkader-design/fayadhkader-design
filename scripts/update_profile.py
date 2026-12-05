@@ -431,7 +431,7 @@ def render_hero_svg(stats: dict, theme_name: str) -> str:
     <circle cx="26" cy="22" r="4" fill="{t['dot_chrome']}" />
     <circle cx="40" cy="22" r="4" fill="{t['dot_chrome']}" />
     <circle cx="54" cy="22" r="4" fill="{t['dot_chrome']}" />
-    <text x="72" y="25.5" class="mono" fill="{t['text_muted']}">fayadhkader-design / README.md</text>
+    <text x="72" y="25.5" class="mono" fill="{t['text_muted']}">fayadh@unc  ~  /projects</text>
 
     <!-- Active Status Pill -->
     <rect x="674" y="11" width="174" height="22" rx="11" fill="{t['accent_soft']}" stroke="{t['accent_border']}" stroke-width="1" />

@@ -115,7 +115,7 @@
     <circle cx="26" cy="22" r="4" fill="#30363d" />
     <circle cx="40" cy="22" r="4" fill="#30363d" />
     <circle cx="54" cy="22" r="4" fill="#30363d" />
-    <text x="72" y="25.5" class="mono" fill="#8b949e">fayadhkader-design / README.md</text>
+    <text x="72" y="25.5" class="mono" fill="#8b949e">fayadh@unc  ~  /projects</text>
 
     <!-- Active Status Pill -->
     <rect x="674" y="11" width="174" height="22" rx="11" fill="rgba(63, 185, 80, 0.12)" stroke="rgba(63, 185, 80, 0.30)" stroke-width="1" />
@@ -150,10 +150,10 @@
     <line x1="572" y1="98" x2="830" y2="98" stroke="#21262d" stroke-width="1" />
 
     <!-- Row 1 Metrics -->
-    <text x="572" y="127" class="metric-val" fill="#f0f6fc">1,168</text>
+    <text x="572" y="127" class="metric-val" fill="#f0f6fc">1,170</text>
     <text x="572" y="143" class="metric-lbl" fill="#8b949e">contributions</text>
 
-    <text x="708" y="127" class="metric-val" fill="#f0f6fc">983</text>
+    <text x="708" y="127" class="metric-val" fill="#f0f6fc">985</text>
     <text x="708" y="143" class="metric-lbl" fill="#8b949e">commits</text>
 
     <!-- Row 2 Metrics -->
