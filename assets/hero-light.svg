@@ -139,7 +139,7 @@
 
     <g clip-path="url(#shipping-clip-light)">
       <circle cx="54" cy="253" r="3.2" fill="#1a7f37" />
-      <text x="66" y="257" class="mono-repo" fill="#1f2328">ServeAI <tspan class="sans-sub" fill="#57606a">— on-device iOS tennis serve analysis</tspan><tspan class="caret" fill="#1a7f37"> ▍</tspan></text>
+      <text x="66" y="257" class="mono-repo" fill="#1f2328">fajrclub-web <tspan class="sans-sub" fill="#57606a">— FajrClub — Official landing page, archite...</tspan><tspan class="caret" fill="#1a7f37"> ▍</tspan></text>
     </g>
 
     <!-- Right Column: Live Telemetry Panel -->
@@ -150,28 +150,28 @@
     <line x1="572" y1="98" x2="830" y2="98" stroke="#eaeef2" stroke-width="1" />
 
     <!-- Row 1 Metrics -->
-    <text x="572" y="127" class="metric-val" fill="#1f2328">1,175</text>
+    <text x="572" y="127" class="metric-val" fill="#1f2328">1,185</text>
     <text x="572" y="143" class="metric-lbl" fill="#57606a">contributions</text>
 
-    <text x="708" y="127" class="metric-val" fill="#1f2328">990</text>
+    <text x="708" y="127" class="metric-val" fill="#1f2328">993</text>
     <text x="708" y="143" class="metric-lbl" fill="#57606a">commits</text>
 
     <!-- Row 2 Metrics -->
-    <text x="572" y="177" class="metric-val" fill="#1f2328">61</text>
+    <text x="572" y="177" class="metric-val" fill="#1f2328">63</text>
     <text x="572" y="193" class="metric-lbl" fill="#57606a">active days</text>
 
-    <text x="708" y="177" class="metric-val" fill="#1f2328">9</text>
+    <text x="708" y="177" class="metric-val" fill="#1f2328">10</text>
     <text x="708" y="193" class="metric-lbl" fill="#57606a">repositories</text>
 
     <line x1="572" y1="206" x2="830" y2="206" stroke="#eaeef2" stroke-width="1" />
 
     <!-- Language Bar -->
     <g clip-path="url(#lang-bar-clip-light)">
-      <rect x="572.0" y="218" width="144.8" height="7" fill="#3572A5" /><rect x="718.8" y="218" width="73.7" height="7" fill="#F05138" /><rect x="794.4" y="218" width="35.6" height="7" fill="#3178c6" />
+      <rect x="572.0" y="218" width="142.2" height="7" fill="#3572A5" /><rect x="716.2" y="218" width="76.2" height="7" fill="#F05138" /><rect x="794.4" y="218" width="35.6" height="7" fill="#3178c6" />
     </g>
 
     <!-- Language Legend -->
-    <circle cx="575.5" cy="242" r="3.5" fill="#3572A5" /><text x="583" y="245.5" class="mono-sm" fill="#24292f">Python <tspan fill="#57606a">57%</tspan></text><circle cx="673.5" cy="242" r="3.5" fill="#F05138" /><text x="681" y="245.5" class="mono-sm" fill="#24292f">Swift <tspan fill="#57606a">29%</tspan></text><circle cx="769.5" cy="242" r="3.5" fill="#3178c6" /><text x="777" y="245.5" class="mono-sm" fill="#24292f">TS <tspan fill="#57606a">14%</tspan></text>
+    <circle cx="575.5" cy="242" r="3.5" fill="#3572A5" /><text x="583" y="245.5" class="mono-sm" fill="#24292f">Python <tspan fill="#57606a">56%</tspan></text><circle cx="673.5" cy="242" r="3.5" fill="#F05138" /><text x="681" y="245.5" class="mono-sm" fill="#24292f">Swift <tspan fill="#57606a">30%</tspan></text><circle cx="769.5" cy="242" r="3.5" fill="#3178c6" /><text x="777" y="245.5" class="mono-sm" fill="#24292f">TS <tspan fill="#57606a">14%</tspan></text>
 
     <text x="572" y="263" class="mono-xs" fill="#8c959f">auto-synced Dec 06, 2026</text>
   </g>
