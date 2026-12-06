@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/hero-dark.svg assets/hero-light.svg assets/stack-dark.svg assets/stack-light.svg
+          git add assets/hero-dark.svg assets/hero-light.svg assets/stack-dark.svg assets/stack-light.svg assets/contact-dark.svg assets/contact-light.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh live profile telemetry SVGs"
             git push

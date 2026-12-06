@@ -549,6 +549,26 @@ def render_stack_svg(theme_name: str) -> str:
 """
 
 
+def render_contact_svg(theme_name: str) -> str:
+    t = THEMES[theme_name]
+    return f"""<svg width="156" height="32" viewBox="0 0 156 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Email fayadhk@unc.edu">
+  <style>
+    .mail-txt {{
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+    }}
+  </style>
+  <rect x="0.5" y="0.5" width="155" height="31" rx="8" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1" />
+  <g stroke="{t['accent']}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="13" y="10.5" width="14" height="11" rx="2" fill="none" />
+    <path d="M14 11.8L20 16.5L26 11.8" />
+  </g>
+  <text x="35" y="19.8" class="mail-txt" fill="{t['text_body']}">fayadhk@unc.edu</text>
+</svg>
+"""
+
+
 def main() -> int:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -561,6 +581,9 @@ def main() -> int:
         )
         (ASSETS_DIR / f"stack-{theme_name}.svg").write_text(
             render_stack_svg(theme_name), encoding="utf-8"
+        )
+        (ASSETS_DIR / f"contact-{theme_name}.svg").write_text(
+            render_contact_svg(theme_name), encoding="utf-8"
         )
 
     print(json.dumps(stats, indent=2))
