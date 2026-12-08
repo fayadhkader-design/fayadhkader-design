@@ -135,11 +135,11 @@
     <!-- Currently Shipping Strip -->
     <rect x="34" y="212" width="494" height="62" rx="10" fill="#131922" stroke="#262e3a" stroke-width="1" />
     <text x="50" y="233" class="mono-eyebrow" fill="#8b949e" style="font-size: 9.8px;">&gt; CURRENTLY SHIPPING</text>
-    <text x="512" y="233" text-anchor="end" class="mono-xs" fill="#545d68">pushed Dec 07</text>
+    <text x="512" y="233" text-anchor="end" class="mono-xs" fill="#545d68">pushed Dec 08</text>
 
     <g clip-path="url(#shipping-clip-dark)">
       <circle cx="54" cy="253" r="3.2" fill="#3fb950" />
-      <text x="66" y="257" class="mono-repo" fill="#f0f6fc">TempoCam <tspan class="sans-sub" fill="#8b949e">— Native iOS practice camera, live pitch studio...</tspan><tspan class="caret" fill="#3fb950"> ▍</tspan></text>
+      <text x="66" y="257" class="mono-repo" fill="#f0f6fc">FajrClub <tspan class="sans-sub" fill="#8b949e">— Native iOS 26 Fajr Silent-Mode alarm, local p...</tspan><tspan class="caret" fill="#3fb950"> ▍</tspan></text>
     </g>
 
     <!-- Right Column: Live Telemetry Panel -->
@@ -150,14 +150,14 @@
     <line x1="572" y1="98" x2="830" y2="98" stroke="#21262d" stroke-width="1" />
 
     <!-- Row 1 Metrics -->
-    <text x="572" y="127" class="metric-val" fill="#f0f6fc">1,413</text>
+    <text x="572" y="127" class="metric-val" fill="#f0f6fc">1,447</text>
     <text x="572" y="143" class="metric-lbl" fill="#8b949e">contributions</text>
 
-    <text x="708" y="127" class="metric-val" fill="#f0f6fc">1,176</text>
+    <text x="708" y="127" class="metric-val" fill="#f0f6fc">1,209</text>
     <text x="708" y="143" class="metric-lbl" fill="#8b949e">commits</text>
 
     <!-- Row 2 Metrics -->
-    <text x="572" y="177" class="metric-val" fill="#f0f6fc">64</text>
+    <text x="572" y="177" class="metric-val" fill="#f0f6fc">65</text>
     <text x="572" y="193" class="metric-lbl" fill="#8b949e">active days</text>
 
     <text x="708" y="177" class="metric-val" fill="#f0f6fc">12</text>
@@ -173,7 +173,7 @@
     <!-- Language Legend -->
     <circle cx="575.5" cy="242" r="3.5" fill="#ff6e54" /><text x="583" y="245.5" class="mono-sm" fill="#c9d1d9">Swift <tspan fill="#8b949e">47%</tspan></text><circle cx="673.5" cy="242" r="3.5" fill="#4b8bbe" /><text x="681" y="245.5" class="mono-sm" fill="#c9d1d9">Python <tspan fill="#8b949e">43%</tspan></text><circle cx="769.5" cy="242" r="3.5" fill="#4d93e0" /><text x="777" y="245.5" class="mono-sm" fill="#c9d1d9">TS <tspan fill="#8b949e">10%</tspan></text>
 
-    <text x="572" y="263" class="mono-xs" fill="#545d68">auto-synced Dec 07, 2026</text>
+    <text x="572" y="263" class="mono-xs" fill="#545d68">auto-synced Dec 08, 2026</text>
   </g>
 
   <!-- Crisp Outer Border -->
