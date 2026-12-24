@@ -173,7 +173,7 @@
     <!-- Language Legend -->
     <circle cx="575.5" cy="242" r="3.5" fill="#ff6e54" /><text x="583" y="245.5" class="mono-sm" fill="#c9d1d9">Swift <tspan fill="#8b949e">56%</tspan></text><circle cx="673.5" cy="242" r="3.5" fill="#4b8bbe" /><text x="681" y="245.5" class="mono-sm" fill="#c9d1d9">Python <tspan fill="#8b949e">37%</tspan></text><circle cx="769.5" cy="242" r="3.5" fill="#4d93e0" /><text x="777" y="245.5" class="mono-sm" fill="#c9d1d9">TS <tspan fill="#8b949e">7%</tspan></text>
 
-    <text x="572" y="263" class="mono-xs" fill="#545d68">auto-synced Dec 23, 2026</text>
+    <text x="572" y="263" class="mono-xs" fill="#545d68">auto-synced Dec 24, 2026</text>
   </g>
 
   <!-- Crisp Outer Border -->
